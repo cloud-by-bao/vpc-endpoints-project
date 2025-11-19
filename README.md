@@ -4,8 +4,9 @@
 
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-networks-endpoints)
 
-**Author:** Bao Luong  
-**Email:** baodevops21@gmail.com
+**👤 Author:** Bao Luong  
+**📧 Email:** baodevops21@gmail.com  
+**💼 LinkedIn:** [bluong21](https://www.linkedin.com/in/bluong21/)
 
 ---
 
